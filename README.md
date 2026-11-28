@@ -27,5 +27,7 @@
 <img width="1080" height="158" alt="image" src="https://github.com/user-attachments/assets/58ec94f4-d2df-495f-8bf1-aea6c9b68ae2" />
 
 <svg width="450" height="150" viewBox="0 0 450 150" xmlns="http://www.w3.org/2000/svg">
+
+${\color{#ee85ff}#JJsBurpsStink}$
  
 <img src="https://github.com/user-attachments/assets/88da7050-af78-428e-b2fa-ab944a30b55d" width=100%/>
